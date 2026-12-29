@@ -1,4 +1,4 @@
-## Interface: 30300
+## Interface: 50400
 ## 
 ## Title: Gatherer
 ## Title-frFR: Gatherer
@@ -10,7 +10,7 @@
 ## Notes-ruRU: |@Version: 3@|Gatherer, отображает собранное на миникарте и карте мира
 ## 
 ## Version: 3.1.15
-## Author: Norganna
+## Author: Sirus
 ##
 # myAddOns Support Metadata
 ## X-Date: 
